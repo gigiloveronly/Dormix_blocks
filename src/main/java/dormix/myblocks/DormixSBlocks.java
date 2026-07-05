@@ -2,6 +2,7 @@ package dormix.myblocks;
 
 import dormix.myblocks.blocks.ModBlocks;
 import dormix.myblocks.blocks.ModItems;
+import dormix.myblocks.worldgen.gen.WorldGenMaker;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -24,6 +25,8 @@ public class DormixSBlocks implements ModInitializer {
 		// Proceed with mild caution.
 		ModBlocks.initialize();
 		ModItems.initialize();
+		WorldGenMaker.ModWorldGeneration.generateModWorldGen();
+
 		LOGGER.info("Hello Fabric world!");
 	}
 

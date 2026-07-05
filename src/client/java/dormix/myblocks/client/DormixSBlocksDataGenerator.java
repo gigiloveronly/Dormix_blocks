@@ -19,8 +19,8 @@ public class DormixSBlocksDataGenerator implements DataGeneratorEntrypoint {
 
 	@Override
 	public void buildRegistry(RegistrySetBuilder registryBuilder) {
-		registryBuilder.add(Registries.CONFIGURED_FEATURE, DormixSBlocksConfiguredFeatures::configure);
-		registryBuilder.add(Registries.PLACED_FEATURE, DormixSBlocksWorldPlacedFeatures::configure);
 		DataGeneratorEntrypoint.super.buildRegistry(registryBuilder);
+		registryBuilder.add(Registries.CONFIGURED_FEATURE, dormix.myblocks.worldgen.DormixSBlocksConfiguredFeatures::configure);
+		registryBuilder.add(Registries.PLACED_FEATURE, dormix.myblocks.worldgen.DormixSBlocksWorldPlacedFeatures::configure);
 	}
 }

@@ -2,19 +2,16 @@ package dormix.myblocks.client;
 
 import dormix.myblocks.DormixSBlocks;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
-import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.fabricmc.fabric.api.biome.v1.ModificationPhase;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.tags.BiomeTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.VerticalAnchor;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
-import net.minecraft.world.level.levelgen.heightproviders.BiasedToBottomHeight;
 import net.minecraft.world.level.levelgen.heightproviders.UniformHeight;
 import net.minecraft.world.level.levelgen.placement.*;
 
@@ -51,7 +48,9 @@ public class DormixSBlocksWorldPlacedFeatures {
                         SPLOCHLIMESTONEMODIFIER
                 )
         );
+    }
 
+    public static void Register() {
         addToBiome("sploched_limestone_placed", GenerationStep.Decoration.RAW_GENERATION);
     }
 }

@@ -1,9 +1,9 @@
 {
-  "feature": "dormix-blocks:sploches_of_limestone",
+  "feature": "dormix-blocks:limestone_gen_config_key",
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 3
+      "count": 10
     },
     {
       "type": "minecraft:biome"
@@ -14,12 +14,13 @@
     {
       "type": "minecraft:height_range",
       "height": {
-        "type": "minecraft:uniform",
+        "type": "minecraft:biased_to_bottom",
+        "inner": 3,
         "max_inclusive": {
-          "absolute": -5
+          "below_top": 0
         },
         "min_inclusive": {
-          "absolute": 5
+          "absolute": 0
         }
       }
     }

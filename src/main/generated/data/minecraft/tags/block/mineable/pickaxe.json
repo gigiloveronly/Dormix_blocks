@@ -1,0 +1,26 @@
+{
+  "values": [
+    "dormix-blocks:limestone_wall",
+    "dormix-blocks:limestone",
+    "dormix-blocks:limestone_stair",
+    "dormix-blocks:limestone_slab",
+    "dormix-blocks:polished_limestone",
+    "dormix-blocks:polished_limestone_slab",
+    "dormix-blocks:polished_limestone_stair",
+    "dormix-blocks:polished_limestone_wall",
+    "dormix-blocks:polished_limestone_pillar",
+    "dormix-blocks:limestone_bricks",
+    "dormix-blocks:limestone_bricks_slab",
+    "dormix-blocks:limestone_bricks_wall",
+    "dormix-blocks:limestone_bricks_slab",
+    "dormix-blocks:mossy_limestone_bricks",
+    "dormix-blocks:mossy_limestone_bricks_slab",
+    "dormix-blocks:mossy_limestone_bricks_wall",
+    "dormix-blocks:mossy_limestone_bricks_slab",
+    "dormix-blocks:mossy_polished_limestone_pillar",
+    "dormix-blocks:wrought_iron_block",
+    "dormix-blocks:wrought_iron_block_stair",
+    "dormix-blocks:wrought_iron_block_slab",
+    "dormix-blocks:wrought_iron_block_wall"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dormix-blocks:block/limestone_slab"
+    },
+    "type=double": {
+      "model": "dormix-blocks:block/limestone"
+    },
+    "type=top": {
+      "model": "dormix-blocks:block/limestone_slab_top"
+    }
+  }
+}

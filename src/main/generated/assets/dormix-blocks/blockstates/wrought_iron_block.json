@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "dormix-blocks:block/wrought_iron_block"
+    }
+  }
+}

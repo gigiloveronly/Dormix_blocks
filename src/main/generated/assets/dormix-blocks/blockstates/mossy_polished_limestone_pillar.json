@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "dormix-blocks:block/mossy_polished_limestone_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "dormix-blocks:block/mossy_polished_limestone_pillar"
+    },
+    "axis=z": {
+      "model": "dormix-blocks:block/mossy_polished_limestone_pillar",
+      "x": 90
+    }
+  }
+}

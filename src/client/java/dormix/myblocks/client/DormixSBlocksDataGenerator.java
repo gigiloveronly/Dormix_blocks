@@ -1,0 +1,26 @@
+package dormix.myblocks.client;
+
+import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
+import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+import net.minecraft.core.RegistrySetBuilder;
+import net.minecraft.core.registries.Registries;
+
+public class DormixSBlocksDataGenerator implements DataGeneratorEntrypoint {
+	@Override
+	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
+		FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
+		pack.addProvider(DormixSBlocksModelProvider::new);
+		pack.addProvider(DormixSBlocksTranslatorProvider::new);
+		pack.addProvider(DormixSBlocksLootTableProvider::new);
+		pack.addProvider(DormixSBlocksRecipeProvider::new);
+		pack.addProvider(DormixSBlocksTagProvider::new);
+		pack.addProvider(DormixSBlocksFeatureGenerator::new);
+	}
+
+	@Override
+	public void buildRegistry(RegistrySetBuilder registryBuilder) {
+		registryBuilder.add(Registries.CONFIGURED_FEATURE, DormixSBlocksConfiguredFeatures::configure);
+		registryBuilder.add(Registries.PLACED_FEATURE, DormixSBlocksWorldPlacedFeatures::configure);
+		DataGeneratorEntrypoint.super.buildRegistry(registryBuilder);
+	}
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "dormix-blocks:limestone",
+  "result": {
+    "id": "dormix-blocks:limestone_bricks"
+  }
+}

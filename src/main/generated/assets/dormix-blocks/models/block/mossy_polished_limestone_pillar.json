@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "dormix-blocks:block/mossy_polished_limestone_pillar_top",
+    "side": "dormix-blocks:block/mossy_polished_limestone_pillar"
+  }
+}

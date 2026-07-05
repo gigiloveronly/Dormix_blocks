@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "l": "dormix-blocks:wrought_iron_ingot"
+  },
+  "pattern": [
+    "ll",
+    "ll"
+  ],
+  "result": {
+    "id": "dormix-blocks:wrought_iron_block"
+  }
+}

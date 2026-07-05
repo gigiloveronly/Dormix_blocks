@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "dormix-blocks:block/limestone",
+    "side": "dormix-blocks:block/limestone",
+    "top": "dormix-blocks:block/limestone"
+  }
+}

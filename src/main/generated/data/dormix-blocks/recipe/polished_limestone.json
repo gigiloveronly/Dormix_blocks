@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "l": "dormix-blocks:limestone"
+  },
+  "pattern": [
+    "ll",
+    "ll"
+  ],
+  "result": {
+    "id": "dormix-blocks:polished_limestone"
+  }
+}

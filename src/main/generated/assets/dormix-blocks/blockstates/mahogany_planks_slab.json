@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dormix-blocks:block/mahogany_planks_slab"
+    },
+    "type=double": {
+      "model": "dormix-blocks:block/mahogany_planks"
+    },
+    "type=top": {
+      "model": "dormix-blocks:block/mahogany_planks_slab_top"
+    }
+  }
+}

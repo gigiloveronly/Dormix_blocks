@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "dormix-blocks:mossy_limestone_bricks",
+  "result": {
+    "id": "dormix-blocks:mossy_limestone_bricks_wall"
+  }
+}

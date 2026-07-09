@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "dormix-blocks:block/mahogany_planks"
+  }
+}

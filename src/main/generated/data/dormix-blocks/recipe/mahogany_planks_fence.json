@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_fence",
+  "key": {
+    "l": "dormix-blocks:mahogany_planks",
+    "x": "minecraft:stick"
+  },
+  "pattern": [
+    "lxl",
+    "lxl"
+  ],
+  "result": {
+    "count": 3,
+    "id": "dormix-blocks:mahogany_planks_fence"
+  }
+}

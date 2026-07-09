@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    "dormix-blocks:mahogany_planks"
+  ],
+  "result": {
+    "id": "dormix-blocks:mahogany_planks_button"
+  }
+}

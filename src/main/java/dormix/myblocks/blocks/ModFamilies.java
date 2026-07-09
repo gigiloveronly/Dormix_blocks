@@ -1,6 +1,7 @@
 package dormix.myblocks.blocks;
 
 import com.google.common.collect.Maps;
+import net.fabricmc.fabric.api.object.builder.v1.block.type.WoodTypeBuilder;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.world.level.block.Block;
 
@@ -25,6 +26,7 @@ public class ModFamilies {
             .wall(ModBlocks.LIMESTONE_WALL)
             .bricks(ModBlocks.LIMESTONE_BRICKS).dontGenerateModel()
             .polished(ModBlocks.POLISHED_LIMESTONE).dontGenerateModel()
+            .tiles(ModBlocks.LIMESTONE_TILES)
             .generateStonecutterRecipe()
             .getFamily();
 
@@ -40,6 +42,7 @@ public class ModFamilies {
             .stairs(ModBlocks.LIMESTONE_BRICKS_STAIR)
             .slab(ModBlocks.LIMESTONE_BRICKS_SLAB)
             .wall(ModBlocks.LIMESTONE_BRICKS_WALL)
+            .cracked(ModBlocks.CRACKED_LIMESTONE_BRICKS)
             .generateStonecutterRecipe()
             .getFamily();
 
@@ -47,6 +50,7 @@ public class ModFamilies {
             .stairs(ModBlocks.MOSSY_LIMESTONE_BRICKS_STAIR)
             .slab(ModBlocks.MOSSY_LIMESTONE_BRICKS_SLAB)
             .wall(ModBlocks.MOSSY_LIMESTONE_BRICKS_WALL)
+            .cracked(ModBlocks.CRACKED_MOSSY_LIMESTONE_BRICKS)
             .generateStonecutterRecipe()
             .getFamily();
 
@@ -54,6 +58,23 @@ public class ModFamilies {
             .stairs(ModBlocks.WROUGHT_IRON_BLOCK_STAIR)
             .slab(ModBlocks.WROUGHT_IRON_BLOCK_SLAB)
             .wall(ModBlocks.WROUGHT_IRON_BLOCK_WALL)
+            .trapdoor(ModBlocks.WROUGHT_IRON_TRAPDOOR)
+            .pressurePlate(ModBlocks.WROUGHT_IRON_PRESSURE_PLATE)
+            .getFamily();
+
+    public static final BlockFamily MAHOGANY_WOOD = new BlockFamily.Builder(ModBlocks.MAHOGANY_PLANKS)
+            // .log(ModBlocks.MAHOGANY_LOG)
+            // .strippedLog(ModBlocks.STRIPPED_MAHOGANY_LOG)
+            .slab(ModBlocks.MAHOGANY_PLANK_SLAB)
+            .stairs(ModBlocks.MAHOGANY_PLANK_STAIR)
+            .fence(ModBlocks.MAHOGANY_PLANK_FENCE)
+            .button(ModBlocks.MAHOGANY_PLANK_BUTTON)
+            .pressurePlate(ModBlocks.MAHOGANY_PLANK_PRESSURE_PLATE)
+            .fenceGate(ModBlocks.MAHOGANY_PLANK_GATE)
+            .door(ModBlocks.MAHOGANY_PLANK_DOOR)
+            .trapdoor(ModBlocks.MAHOGANY_PLANK_TRAPDOOR)
+            .recipeGroupPrefix("wooden")
+            .recipeUnlockedBy("has_planks")
             .getFamily();
 
     public static Stream<BlockFamily> getAllFamilies() {

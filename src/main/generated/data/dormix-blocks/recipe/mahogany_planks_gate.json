@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "wooden_fence_gate",
+  "key": {
+    "l": "minecraft:stick",
+    "x": "dormix-blocks:mahogany_planks"
+  },
+  "pattern": [
+    "lxl",
+    "lxl"
+  ],
+  "result": {
+    "id": "dormix-blocks:mahogany_planks_gate"
+  }
+}

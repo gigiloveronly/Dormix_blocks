@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_shelf_unconnected",
+  "textures": {
+    "all": "dormix-blocks:block/mahogany_planks_shelf",
+    "particle": "dormix-blocks:block/mahogany_planks"
+  }
+}

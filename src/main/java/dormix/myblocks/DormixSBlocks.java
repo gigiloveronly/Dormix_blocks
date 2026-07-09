@@ -1,12 +1,15 @@
 package dormix.myblocks;
 
 import dormix.myblocks.blocks.ModBlocks;
+import dormix.myblocks.blocks.ModEntities;
 import dormix.myblocks.blocks.ModItems;
 import dormix.myblocks.worldgen.gen.WorldGenMaker;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.entity.ShelfBlockEntity;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -25,6 +28,7 @@ public class DormixSBlocks implements ModInitializer {
 		// Proceed with mild caution.
 		ModBlocks.initialize();
 		ModItems.initialize();
+		ModEntities.Initalize();
 		WorldGenMaker.ModWorldGeneration.generateModWorldGen();
 
 		LOGGER.info("Hello Fabric world!");

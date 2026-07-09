@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "dormix-blocks:mahogany_log"
+  ],
+  "result": {
+    "count": 4,
+    "id": "dormix-blocks:mahogany_planks"
+  }
+}

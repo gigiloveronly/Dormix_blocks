@@ -22,14 +22,12 @@ public class DormixSBlocksConfiguredFeatures {
 
     public static void configure(BootstrapContext<ConfiguredFeature<?, ?>> context) {
         RuleTest StoneReplaceables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
-        RuleTest DeepReplaceables = new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES);
 
         List<OreConfiguration.TargetBlockState> limestoneConfig =
                 List.of(
-                        OreConfiguration.target(StoneReplaceables, ModBlocks.LIMESTONE.defaultBlockState()),
-                        OreConfiguration.target(DeepReplaceables, ModBlocks.LIMESTONE.defaultBlockState())
+                        OreConfiguration.target(StoneReplaceables, ModBlocks.LIMESTONE.defaultBlockState())
                 );
-        register(context, LIMESTONE_CONFIG_KEY, Feature.ORE, new OreConfiguration(limestoneConfig, 50));
+        register(context, LIMESTONE_CONFIG_KEY, Feature.ORE, new OreConfiguration(limestoneConfig, 40));
     }
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {
         return ResourceKey.create(

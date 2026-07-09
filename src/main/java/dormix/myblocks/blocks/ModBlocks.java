@@ -1,13 +1,16 @@
 package dormix.myblocks.blocks;
 
 import dormix.myblocks.DormixSBlocks;
+import dormix.myblocks.blocks.classes.ModShelfBlock;
+import dormix.myblocks.blocks.classes.WroughtIronBars;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityType;
+import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
+import net.minecraft.core.Direction;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.data.BlockFamilies;
-import net.minecraft.data.BlockFamily;
-import net.minecraft.references.BlockItemId;
+import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
@@ -15,12 +18,14 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.entity.ShelfBlockEntity;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.function.Function;
-import java.util.stream.Stream;
 
 public class ModBlocks {
     private static Block register(String name, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties, boolean shouldRegisterItem) {
@@ -84,6 +89,13 @@ public class ModBlocks {
             true
     );
 
+    public static final Block LIMESTONE_TILES = register(
+            "limestone_tiles",
+            Block::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.ANDESITE).mapColor(MapColor.QUARTZ).sound(SoundType.TUFF),
+            true
+    );
+
 
     public static final Block POLISHED_LIMESTONE = register(
             "polished_limestone",
@@ -121,6 +133,13 @@ public class ModBlocks {
 
     public static final Block LIMESTONE_BRICKS = register(
             "limestone_bricks",
+            Block::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BRICKS).mapColor(MapColor.QUARTZ).sound(SoundType.STONE),
+            true
+    );
+
+    public static final Block CRACKED_LIMESTONE_BRICKS = register(
+            "cracked_limestone_bricks",
             Block::new,
             BlockBehaviour.Properties.ofFullCopy(Blocks.BRICKS).mapColor(MapColor.QUARTZ).sound(SoundType.STONE),
             true
@@ -173,6 +192,20 @@ public class ModBlocks {
             true
     );
 
+    public static final Block MOSSY_POLISHED_LIMESTONE = register(
+            "mossy_polished_limestone",
+            Block::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.MOSSY_COBBLESTONE).mapColor(MapColor.QUARTZ).sound(SoundType.STONE),
+            true
+    );
+
+    public static final Block CRACKED_MOSSY_LIMESTONE_BRICKS = register(
+            "cracked_mossy_limestone_bricks",
+            Block::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.MOSSY_COBBLESTONE).mapColor(MapColor.QUARTZ).sound(SoundType.STONE),
+            true
+    );
+
     public static final Block LIMESTONE_BRICKS_WALL = register(
             "limestone_bricks_wall",
             WallBlock::new,
@@ -209,6 +242,151 @@ public class ModBlocks {
             true
     );
 
+    public static final Block WROUGHT_IRON_BAR = register(
+            "wrought_iron_bar",
+            WroughtIronBars::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BARS).mapColor(MapColor.COLOR_BLACK).sound(SoundType.IRON),
+            true
+    );
+
+    public static final Block WROUGHT_IRON_GRATE = register(
+            "wrought_iron_grate",
+            Block::new,
+            BlockBehaviour.Properties.of().noOcclusion()
+                    .requiresCorrectToolForDrops()
+                    .isValidSpawn(Blocks::never)
+                    .isRedstoneConductor(Blocks::never)
+                    .isSuffocating(Blocks::never)
+                    .isViewBlocking(Blocks::never)
+                    .sound(SoundType.IRON)
+                    .mapColor(MapColor.COLOR_BLACK),
+            true
+    );
+
+    public static final Block WROUGHT_IRON_TRAPDOOR = register(
+            "wrought_iron_trapdoor",
+            p -> {return new TrapDoorBlock(ModTypes.WROUGHT_IRON, p);},
+            BlockBehaviour.Properties.ofFullCopy(ModBlocks.WROUGHT_IRON_BLOCK).noOcclusion()
+                    .requiresCorrectToolForDrops()
+                    .isValidSpawn(Blocks::never)
+                    .isRedstoneConductor(Blocks::never)
+                    .isSuffocating(Blocks::never)
+                    .isViewBlocking(Blocks::never),
+            true
+    );
+
+    public static final Block WROUGHT_IRON_PRESSURE_PLATE = register(
+            "wrought_iron_pressure_plate",
+            p -> new PressurePlateBlock(ModTypes.WROUGHT_IRON, p),
+            BlockBehaviour.Properties.ofFullCopy(ModBlocks.WROUGHT_IRON_BLOCK),
+            true
+    );
+
+    public static final Block MAHOGANY_LOG = register(
+            "mahogany_log",
+            RotatedPillarBlock::new,
+            logProperties(MapColor.TERRACOTTA_RED, MapColor.TERRACOTTA_LIGHT_BLUE, SoundType.WOOD),
+            true
+
+    );
+
+    public static final Block STRIPPED_MAHOGANY_LOG = register(
+            "stripped_mahogany_log",
+            RotatedPillarBlock::new,
+            logProperties(MapColor.TERRACOTTA_RED, MapColor.TERRACOTTA_RED, SoundType.WOOD),
+            true
+
+    );
+
+    public static final Block MAHOGANY_PLANKS = register(
+            "mahogany_planks",
+            Block::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_PLANKS).mapColor(MapColor.TERRACOTTA_RED),
+            true
+
+    );
+
+    public static final Block MAHOGANY_PLANK_SLAB = register(
+            "mahogany_planks_slab",
+            SlabBlock::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_PLANKS).mapColor(MapColor.TERRACOTTA_RED),
+            true
+
+    );
+
+    public static final Block MAHOGANY_PLANK_FENCE = register(
+            "mahogany_planks_fence",
+            FenceBlock::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_PLANKS).mapColor(MapColor.TERRACOTTA_RED),
+            true
+
+    );
+
+    public static final Block MAHOGANY_PLANK_GATE = register(
+            "mahogany_planks_gate",
+            p -> new FenceGateBlock(ModTypes.MAHOGANY, p),
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_PLANKS).mapColor(MapColor.TERRACOTTA_RED),
+            true
+
+    );
+
+    public static final Block MAHOGANY_PLANK_BUTTON = register(
+            "mahogany_planks_button",
+            p -> new ButtonBlock(ModTypes.MAHOGANY.setType(), 30, p),
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_PLANKS).mapColor(MapColor.TERRACOTTA_RED),
+            true
+
+    );
+
+    public static final Block MAHOGANY_PLANK_PRESSURE_PLATE = register(
+            "mahogany_planks_pressure_plate",
+            p -> new PressurePlateBlock(ModTypes.MAHOGANY.setType(), p),
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_PLANKS).mapColor(MapColor.TERRACOTTA_RED),
+            true
+    );
+
+    public static final Block MAHOGANY_PLANK_STAIR = registerStair(
+            "mahogany_planks_stair",
+            MAHOGANY_PLANKS,
+            true
+    );
+
+    public static final Block MAHOGANY_PLANK_TRAPDOOR = register(
+            "mahogany_planks_trapdoor",
+            p -> {return new TrapDoorBlock(ModTypes.MAHOGANY.setType(), p);},
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_TRAPDOOR).mapColor(MapColor.TERRACOTTA_RED),
+            true
+    );
+
+    public static final Block MAHOGANY_PLANK_DOOR = register(
+            "mahogany_planks_door",
+            p -> {return new DoorBlock(ModTypes.MAHOGANY.setType(), p);},
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_DOOR).mapColor(MapColor.TERRACOTTA_RED),
+            true
+    );
+
+    public static final Block MAHOGANY_PLANK_SHELF = register(
+            "mahogany_planks_shelf",
+            ModShelfBlock::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_SHELF).mapColor(MapColor.TERRACOTTA_RED),
+            true
+    );
+
+
+    /* public static final Block WROUGHT_IRON_CATWALK = register(
+            "wrought_iron_catwalk",
+            CatwalkBlock::new,
+            BlockBehaviour.Properties.of().noOcclusion()
+                    .requiresCorrectToolForDrops()
+                    .isValidSpawn(Blocks::never)
+                    .isRedstoneConductor(Blocks::never)
+                    .isSuffocating(Blocks::never)
+                    .isViewBlocking(Blocks::never)
+                    .sound(SoundType.IRON),
+            true
+    );
+    */
+
     private static void AddCreativeBlocks(Block[] MyBlock, ResourceKey<CreativeModeTab> PlaceforTab) {
             CreativeModeTabEvents.modifyOutputEvent(PlaceforTab).register((creativeTab) -> {
                 for (Block block : MyBlock) {
@@ -216,7 +394,25 @@ public class ModBlocks {
                 }
             });
     }
+    private static BlockBehaviour.Properties logProperties(final MapColor topColor, final MapColor sideColor, final SoundType soundType) {
+        return BlockBehaviour.Properties.of()
+                .mapColor(state -> state.getValue(RotatedPillarBlock.AXIS) == Direction.Axis.Y ? topColor : sideColor)
+                .instrument(NoteBlockInstrument.BASS)
+                .strength(2.0F)
+                .sound(soundType)
+                .ignitedByLava();
+    }
+
     public static void initialize() {
+        FlammableBlockRegistry.getDefaultInstance().add(MAHOGANY_LOG, 5, 5);
+        FlammableBlockRegistry.getDefaultInstance().add(MAHOGANY_PLANKS, 5, 5);
+        FlammableBlockRegistry.getDefaultInstance().add(STRIPPED_MAHOGANY_LOG, 5, 5);
+        FlammableBlockRegistry.getDefaultInstance().add(MAHOGANY_PLANK_FENCE, 5, 5);
+        FlammableBlockRegistry.getDefaultInstance().add(MAHOGANY_PLANK_STAIR, 5, 5);
+        FlammableBlockRegistry.getDefaultInstance().add(MAHOGANY_PLANK_SLAB, 5, 5);
+        FlammableBlockRegistry.getDefaultInstance().add(MAHOGANY_PLANK_BUTTON, 5, 5);
+        FlammableBlockRegistry.getDefaultInstance().add(MAHOGANY_PLANK_PRESSURE_PLATE, 5, 5);
+        FlammableBlockRegistry.getDefaultInstance().add(MAHOGANY_PLANK_GATE, 5, 5);
         AddCreativeBlocks(new Block[]{
                 ModBlocks.LIMESTONE_SLAB,
                 ModBlocks.LIMESTONE_STAIR,
@@ -230,18 +426,40 @@ public class ModBlocks {
                 ModBlocks.LIMESTONE_BRICKS_SLAB,
                 ModBlocks.LIMESTONE_BRICKS_WALL,
                 ModBlocks.LIMESTONE_BRICKS_STAIR,
+                ModBlocks.LIMESTONE_TILES,
+                ModBlocks.CRACKED_LIMESTONE_BRICKS,
                 ModBlocks.MOSSY_LIMESTONE_BRICKS,
                 ModBlocks.MOSSY_LIMESTONE_BRICKS_WALL,
                 ModBlocks.MOSSY_LIMESTONE_BRICKS_SLAB,
                 ModBlocks.MOSSY_LIMESTONE_BRICKS_STAIR,
                 ModBlocks.MOSSY_POLISHED_LIMESTONE_PILLAR,
+                ModBlocks.MOSSY_POLISHED_LIMESTONE,
+                ModBlocks.CRACKED_MOSSY_LIMESTONE_BRICKS,
                 ModBlocks.WROUGHT_IRON_BLOCK,
                 ModBlocks.WROUGHT_IRON_BLOCK_SLAB,
                 ModBlocks.WROUGHT_IRON_BLOCK_STAIR,
-                ModBlocks.WROUGHT_IRON_BLOCK_WALL
+                ModBlocks.WROUGHT_IRON_BLOCK_WALL,
+                ModBlocks.WROUGHT_IRON_BAR,
+                ModBlocks.WROUGHT_IRON_GRATE,
+                ModBlocks.MAHOGANY_PLANKS,
+                ModBlocks.STRIPPED_MAHOGANY_LOG,
+                ModBlocks.MAHOGANY_PLANK_SLAB,
+                ModBlocks.MAHOGANY_PLANK_STAIR,
+                ModBlocks.MAHOGANY_PLANK_FENCE,
+                ModBlocks.MAHOGANY_PLANK_GATE,
+                ModBlocks.MAHOGANY_PLANK_TRAPDOOR,
+                ModBlocks.MAHOGANY_PLANK_DOOR,
+                ModBlocks.WROUGHT_IRON_TRAPDOOR,
+                // ModBlocks.MAHOGANY_PLANK_SHELF
         }, CreativeModeTabs.BUILDING_BLOCKS);
         AddCreativeBlocks(new Block[]{
                 ModBlocks.LIMESTONE,
+                ModBlocks.MAHOGANY_LOG,
         }, CreativeModeTabs.NATURAL_BLOCKS);
+        AddCreativeBlocks(new Block[]{
+                ModBlocks.MAHOGANY_PLANK_BUTTON,
+                ModBlocks.MAHOGANY_PLANK_PRESSURE_PLATE,
+                ModBlocks.WROUGHT_IRON_PRESSURE_PLATE
+        }, CreativeModeTabs.REDSTONE_BLOCKS);
     }
 }

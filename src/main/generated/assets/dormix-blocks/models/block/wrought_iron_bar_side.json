@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_bars_side",
+  "textures": {
+    "bars": "dormix-blocks:block/wrought_iron_bar",
+    "edge": "dormix-blocks:block/wrought_iron_bar"
+  }
+}

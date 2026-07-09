@@ -35,11 +35,29 @@ public class DormixSBlocksTranslatorProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.MOSSY_LIMESTONE_BRICKS_WALL, "Mossy Limestone Bricks Wall");
         translationBuilder.add(ModBlocks.MOSSY_LIMESTONE_BRICKS_STAIR, "Mossy Limestone Bricks Stair");
         translationBuilder.add(ModBlocks.MOSSY_POLISHED_LIMESTONE_PILLAR, "Mossy Polished Limestone Pillar");
+        translationBuilder.add(ModBlocks.CRACKED_MOSSY_LIMESTONE_BRICKS, "Cracked Mossy Limestone Bricks");
+        translationBuilder.add(ModBlocks.CRACKED_LIMESTONE_BRICKS, "Cracked Limestone Bricks");
+        translationBuilder.add(ModBlocks.LIMESTONE_TILES, "Limestone Tiles");
+        translationBuilder.add(ModBlocks.MOSSY_POLISHED_LIMESTONE, "Mossy Polished Limestone");
         translationBuilder.add(ModBlocks.WROUGHT_IRON_BLOCK, "Wrought Iron Block");
         translationBuilder.add(ModBlocks.WROUGHT_IRON_BLOCK_STAIR, "Wrought Iron Stair");
+        translationBuilder.add(ModBlocks.WROUGHT_IRON_BAR, "Wrought Iron Bars");
+        translationBuilder.add(ModBlocks.WROUGHT_IRON_GRATE, "Wrought Iron Grate");
         translationBuilder.add(ModBlocks.WROUGHT_IRON_BLOCK_SLAB, "Wrought Iron Slab");
         translationBuilder.add(ModBlocks.WROUGHT_IRON_BLOCK_WALL, "Wrought Iron Wall");
         translationBuilder.add(ModItems.WROUGHT_IRON_INGOT, "Wrought Iron Ingot");
         translationBuilder.add(ModItems.WROUGHT_IRON_NUGGET, "Wrought Iron Nugget");
+        translationBuilder.add(ModBlocks.WROUGHT_IRON_TRAPDOOR, "Wrought Iron Trapdoor");
+        translationBuilder.add(ModBlocks.MAHOGANY_LOG, "Mahogany Log");
+        translationBuilder.add(ModBlocks.STRIPPED_MAHOGANY_LOG, "Stripped Mahogany Log");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANKS, "Mahogany Planks");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_SLAB, "Mahogany Planks Slab");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_STAIR, "Mahogany Planks Stair");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_FENCE, "Mahogany Planks Fence");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_TRAPDOOR, "Mahogany Planks Trapdoor");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_DOOR, "Mahogany Planks Door");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_SHELF, "Mahogany Planks Shelf");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_PRESSURE_PLATE, "Mahogany Planks Pressure Plate");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_BUTTON, "Mahogany Planks Button");
     }
 }

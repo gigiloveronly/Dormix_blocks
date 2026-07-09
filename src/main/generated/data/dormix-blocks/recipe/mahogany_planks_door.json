@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "wooden_door",
+  "key": {
+    "l": "dormix-blocks:mahogany_planks"
+  },
+  "pattern": [
+    "ll",
+    "ll",
+    "ll"
+  ],
+  "result": {
+    "count": 3,
+    "id": "dormix-blocks:mahogany_planks_door"
+  }
+}

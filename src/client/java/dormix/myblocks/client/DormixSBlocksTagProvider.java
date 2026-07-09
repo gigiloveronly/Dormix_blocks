@@ -4,6 +4,7 @@ import dormix.myblocks.DormixSBlocks;
 import dormix.myblocks.blocks.ModBlocks;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
+import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -21,17 +22,46 @@ public class DormixSBlocksTagProvider extends FabricTagsProvider.BlockTagsProvid
         super(output, registryLookupFuture);
     }
 
-    public static final TagKey<Block> LIMESTONE_WALL_TAG = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(DormixSBlocks.MOD_ID, "limestone_wall"));
     @Override
     protected void addTags(HolderLookup.Provider registries) {
+        builder(BlockTags.BARS)
+                .add(ModBlocks.keyOfBlock("wrought_iron_bar"));
+        builder(BlockTags.BUTTONS)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_button"));
+        builder(BlockTags.WOODEN_DOORS)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_door"));
+        builder(BlockTags.DOORS)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_door"));
+        builder(BlockTags.WOODEN_TRAPDOORS)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_trapdoor"));
+        builder(BlockTags.WOODEN_SHELVES)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_shelf"));
+        builder(BlockTags.TRAPDOORS)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_trapdoor"));
+        builder(BlockTags.FENCE_GATES)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_gate"));
+        builder(BlockTags.WOODEN_BUTTONS)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_button"));
+        builder(BlockTags.PRESSURE_PLATES)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_pressure_plate"));
+        builder(BlockTags.WOODEN_PRESSURE_PLATES)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_pressure_plate"));
+        builder(BlockTags.WOODEN_FENCES)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_fence"));
+        builder(BlockTags.FENCES)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_fence"));
+        builder(BlockTags.WOODEN_SLABS)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_slab"));
+        builder(BlockTags.WOODEN_STAIRS)
+                .add(ModBlocks.keyOfBlock("mahogany_planks_stair"));
+        builder(BlockTags.LOGS)
+                .add(ModBlocks.keyOfBlock("mahogany_log"));
         builder(BlockTags.WALLS)
                 .add(ModBlocks.keyOfBlock("limestone_wall"))
                 .add(ModBlocks.keyOfBlock("polished_limestone_wall"))
                 .add(ModBlocks.keyOfBlock("limestone_bricks_wall"))
                 .add(ModBlocks.keyOfBlock("mossy_limestone_bricks_wall"))
                 .add(ModBlocks.keyOfBlock("wrought_iron_block_wall"));
-        builder(BlockTags.STONE_ORE_REPLACEABLES)
-                .add(ModBlocks.keyOfBlock("limestone"));
         builder(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.keyOfBlock("wrought_iron_block"))
                 .add(ModBlocks.keyOfBlock("wrought_iron_block_stair"))

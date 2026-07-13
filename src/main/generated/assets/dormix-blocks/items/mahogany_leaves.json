@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "dormix-blocks:block/mahogany_leaves",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -13123794
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_sign",
+  "key": {
+    "l": "dormix-blocks:mahogany_planks",
+    "x": "minecraft:stick"
+  },
+  "pattern": [
+    "lll",
+    "lll",
+    " x "
+  ],
+  "result": {
+    "count": 3,
+    "id": "dormix-blocks:mahogany_sign_item"
+  }
+}

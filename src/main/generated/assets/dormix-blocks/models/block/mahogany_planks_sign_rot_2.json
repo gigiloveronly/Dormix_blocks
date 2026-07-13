@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_sign_rot_2",
+  "textures": {
+    "all": "dormix-blocks:block/mahogany_planks_sign",
+    "particle": "dormix-blocks:block/mahogany_planks"
+  }
+}

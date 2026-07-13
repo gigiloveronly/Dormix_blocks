@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dormix-blocks:item/mahogany_sign_item"
+  }
+}

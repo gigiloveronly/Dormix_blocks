@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "l": "dormix-blocks:limestone",
+    "x": "minecraft:quartz"
+  },
+  "pattern": [
+    "lx",
+    "xl"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:calcite"
+  }
+}

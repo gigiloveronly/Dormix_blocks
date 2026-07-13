@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_hanging_sign",
+  "key": {
+    "l": "dormix-blocks:stripped_mahogany_log",
+    "x": "minecraft:iron_chain"
+  },
+  "pattern": [
+    "x x",
+    "lll",
+    "lll"
+  ],
+  "result": {
+    "count": 6,
+    "id": "dormix-blocks:mahogany_hanging_sign_item"
+  }
+}

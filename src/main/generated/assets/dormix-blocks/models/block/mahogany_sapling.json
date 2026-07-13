@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "dormix-blocks:block/mahogany_sapling"
+  }
+}

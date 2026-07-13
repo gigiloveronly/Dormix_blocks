@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dormix-blocks:block/mahogany_sapling"
+  }
+}

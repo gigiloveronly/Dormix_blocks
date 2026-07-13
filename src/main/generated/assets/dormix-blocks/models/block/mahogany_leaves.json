@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "dormix-blocks:block/mahogany_leaves"
+  }
+}

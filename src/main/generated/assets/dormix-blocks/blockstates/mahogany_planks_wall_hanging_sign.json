@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "dormix-blocks:block/mahogany_planks_wall_hanging_sign",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "dormix-blocks:block/mahogany_planks_wall_hanging_sign",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "dormix-blocks:block/mahogany_planks_wall_hanging_sign"
+    },
+    "facing=west": {
+      "model": "dormix-blocks:block/mahogany_planks_wall_hanging_sign",
+      "y": 90
+    }
+  }
+}

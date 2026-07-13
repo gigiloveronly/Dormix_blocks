@@ -9,5 +9,7 @@ public class WorldOreMaker {
         public static void generateOres() {
             BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES,
                     DormixSBlocksWorldPlacedFeatures.LIMESTONE_PLACED_KEY);
+            BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES,
+                    DormixSBlocksWorldPlacedFeatures.UPPER_LIMESTONE_PLACED_KEY);
         }
 }

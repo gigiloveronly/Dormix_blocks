@@ -53,11 +53,18 @@ public class DormixSBlocksTranslatorProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.MAHOGANY_PLANKS, "Mahogany Planks");
         translationBuilder.add(ModBlocks.MAHOGANY_PLANK_SLAB, "Mahogany Planks Slab");
         translationBuilder.add(ModBlocks.MAHOGANY_PLANK_STAIR, "Mahogany Planks Stair");
-        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_FENCE, "Mahogany Planks Fence");
-        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_TRAPDOOR, "Mahogany Planks Trapdoor");
-        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_DOOR, "Mahogany Planks Door");
-        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_SHELF, "Mahogany Planks Shelf");
-        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_PRESSURE_PLATE, "Mahogany Planks Pressure Plate");
-        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_BUTTON, "Mahogany Planks Button");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_FENCE, "Mahogany Fence");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_TRAPDOOR, "Mahogany Trapdoor");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_DOOR, "Mahogany Door");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_SHELF, "Mahogany Shelf");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_PRESSURE_PLATE, "Mahogany Pressure Plate");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_BUTTON, "Mahogany Button");
+        translationBuilder.add(ModBlocks.MAHOGANY_PLANK_GATE, "Mahogany Fence Gate");
+        translationBuilder.add(ModBlocks.MAHOGANY_WOOD, "Mahogany Wood");
+        translationBuilder.add(ModBlocks.STRIPPED_MAHOGANY_WOOD, "Stripped Mahogany Wood");
+        translationBuilder.add(ModBlocks.MAHOGANY_SAPLING, "Mahogany Sapling");
+        translationBuilder.add(ModItems.MAHOGANY_SIGN, "Mahogany Sign");
+        translationBuilder.add(ModItems.MAHOGANY_HANGING_SIGN, "Mahogany Hanging Sign");
+        translationBuilder.add(ModBlocks.WROUGHT_IRON_PRESSURE_PLATE, "Wrought Iron Pressure Plate");
     }
 }

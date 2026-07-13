@@ -1,5 +1,6 @@
 package dormix.myblocks.client;
 
+import dormix.myblocks.DormixSBlocks;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import net.minecraft.core.RegistrySetBuilder;
@@ -15,6 +16,7 @@ public class DormixSBlocksDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(DormixSBlocksRecipeProvider::new);
 		pack.addProvider(DormixSBlocksTagProvider::new);
 		pack.addProvider(DormixSBlocksFeatureGenerator::new);
+		pack.addProvider(DormixSItemTagProvider::new);
 	}
 
 	@Override

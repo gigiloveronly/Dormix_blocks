@@ -1,15 +1,18 @@
 package dormix.myblocks;
 
 import dormix.myblocks.blocks.ModBlocks;
-import dormix.myblocks.blocks.ModEntities;
+import dormix.myblocks.blocks.ModBlockEntities;
 import dormix.myblocks.blocks.ModItems;
+import dormix.myblocks.worldgen.DormixSBlocksWorldPlacedFeatures;
 import dormix.myblocks.worldgen.gen.WorldGenMaker;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
+import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.minecraft.resources.Identifier;
 
-import net.minecraft.world.level.block.entity.BlockEntityType;
-import net.minecraft.world.level.block.entity.ShelfBlockEntity;
+import net.minecraft.tags.BiomeTags;
+import net.minecraft.world.level.levelgen.GenerationStep;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -23,12 +26,17 @@ public class DormixSBlocks implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		BiomeModifications.addFeature(
+				BiomeSelectors.tag(BiomeTags.IS_SAVANNA),
+				GenerationStep.Decoration.VEGETAL_DECORATION,
+				DormixSBlocksWorldPlacedFeatures.MAHOGANY_TREE_PLACED_KEY
+		);
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 		ModBlocks.initialize();
 		ModItems.initialize();
-		ModEntities.Initalize();
+		ModBlockEntities.Initalize();
 		WorldGenMaker.ModWorldGeneration.generateModWorldGen();
 
 		LOGGER.info("Hello Fabric world!");

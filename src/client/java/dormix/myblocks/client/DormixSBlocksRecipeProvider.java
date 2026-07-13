@@ -7,6 +7,7 @@ import com.sun.jna.platform.win32.Variant;
 import dormix.myblocks.blocks.ModBlocks;
 import dormix.myblocks.blocks.ModFamilies;
 import dormix.myblocks.blocks.ModItems;
+import net.fabricmc.fabric.impl.recipe.sync.client.RecipeSyncImplClient;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.BlockFamily;
@@ -23,6 +24,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.StonecutterRecipe;
+import net.minecraft.world.level.block.Blocks;
 
 public class DormixSBlocksRecipeProvider extends FabricRecipeProvider {
     public DormixSBlocksRecipeProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
@@ -230,6 +232,41 @@ public class DormixSBlocksRecipeProvider extends FabricRecipeProvider {
                         .group("wooden_fence_gate")
                         .unlockedBy(getHasName(ModBlocks.MAHOGANY_PLANKS), has(ModBlocks.MAHOGANY_PLANKS))
                         .save(output);
+                shaped(RecipeCategory.MISC, ModBlocks.MAHOGANY_PLANK_SHELF.asItem(), 6)
+                        .pattern("lll")
+                        .pattern("   ")
+                        .pattern("lll")
+                        .define('l', ModBlocks.STRIPPED_MAHOGANY_LOG)
+                        .group("shelf")
+                        .unlockedBy(getHasName(ModBlocks.STRIPPED_MAHOGANY_LOG), has(ModBlocks.STRIPPED_MAHOGANY_LOG))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModItems.MAHOGANY_SIGN, 3)
+                        .pattern("lll")
+                        .pattern("lll")
+                        .pattern(" x ")
+                        .define('l', ModBlocks.MAHOGANY_PLANKS)
+                        .define('x', Items.STICK)
+                        .group("wooden_sign")
+                        .unlockedBy(getHasName(ModBlocks.MAHOGANY_PLANKS), has(ModBlocks.MAHOGANY_PLANKS))
+                        .save(output);
+                shaped(RecipeCategory.MISC, ModItems.MAHOGANY_HANGING_SIGN, 6)
+                        .pattern("x x")
+                        .pattern("lll")
+                        .pattern("lll")
+                        .define('l', ModBlocks.STRIPPED_MAHOGANY_LOG)
+                        .define('x', Items.IRON_CHAIN)
+                        .group("wooden_hanging_sign")
+                        .unlockedBy(getHasName(ModBlocks.STRIPPED_MAHOGANY_LOG), has(ModBlocks.STRIPPED_MAHOGANY_LOG))
+                        .save(output);
+
+                shaped(RecipeCategory.MISC, Blocks.CALCITE.asItem(), 4)
+                        .pattern("lx")
+                        .pattern("xl")
+                        .define('l', ModBlocks.LIMESTONE)
+                        .define('x', Items.QUARTZ)
+                        .unlockedBy(getHasName(ModBlocks.LIMESTONE), has(ModBlocks.LIMESTONE))
+                        .save(output);
+
 
                 generateStonecutterRecipe(ModFamilies.LIMESTONE, BlockFamily.Variant.SLAB, ModBlocks.LIMESTONE);
                 generateStonecutterRecipe(ModFamilies.LIMESTONE, BlockFamily.Variant.STAIRS, ModBlocks.LIMESTONE);
@@ -253,8 +290,6 @@ public class DormixSBlocksRecipeProvider extends FabricRecipeProvider {
                 generateStonecutterRecipe(ModFamilies.MOSSY_LIMESTONE_BRICKS, BlockFamily.Variant.STAIRS, ModBlocks.MOSSY_LIMESTONE_BRICKS);
                 generateStonecutterRecipe(ModFamilies.MOSSY_LIMESTONE_BRICKS, BlockFamily.Variant.WALL, ModBlocks.MOSSY_LIMESTONE_BRICKS);
                 generateStonecutterRecipe(ModFamilies.MOSSY_LIMESTONE_BRICKS, BlockFamily.Variant.CRACKED, ModBlocks.MOSSY_LIMESTONE_BRICKS);
-                // generateStonecutterRecipe(ModFamilies.LIMESTONE_BRICKS_FAMILY, BlockFamily.Variant.BRICKS, ModBlocks.LIMESTONE);
-                // generateStonecutterRecipe(ModFamilies.POLISHED_LIMESTONE_FAMILY, BlockFamily.Variant.POLISHED, ModBlocks.LIMESTONE);
                 oreSmelting(
                         List.of(Items.IRON_INGOT), // Inputs
                         RecipeCategory.DECORATIONS, // Category

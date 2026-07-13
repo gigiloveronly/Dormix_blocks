@@ -21,6 +21,10 @@
     "dormix-blocks:wrought_iron_block",
     "dormix-blocks:wrought_iron_block_stair",
     "dormix-blocks:wrought_iron_block_slab",
-    "dormix-blocks:wrought_iron_block_wall"
+    "dormix-blocks:wrought_iron_block_wall",
+    "dormix-blocks:wrought_iron_grate",
+    "dormix-blocks:wrought_iron_bar",
+    "dormix-blocks:wrought_iron_pressure_plate",
+    "dormix-blocks:wrought_iron_trapdoor"
   ]
 }

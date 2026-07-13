@@ -73,6 +73,8 @@ public class ModFamilies {
             .fenceGate(ModBlocks.MAHOGANY_PLANK_GATE)
             .door(ModBlocks.MAHOGANY_PLANK_DOOR)
             .trapdoor(ModBlocks.MAHOGANY_PLANK_TRAPDOOR)
+            .sign(ModBlocks.MAHOGANY_PLANK_SIGN, ModBlocks.MAHOGANY_PLANK_WALL_SIGN)
+            .hangingSign(ModBlocks.MAHOGANY_PLANK_HANGING_SIGN, ModBlocks.MAHOGANY_PLANK_WALL_HANGING_SIGN)
             .recipeGroupPrefix("wooden")
             .recipeUnlockedBy("has_planks")
             .getFamily();
